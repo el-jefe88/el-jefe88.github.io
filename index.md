@@ -31,7 +31,6 @@ December 2026 —  It made more sense to build the news pipeline and use 2 workf
 - 🔙 Backups and `--update=none` on every step
 
 
-Editing briefs created a need to standardize the specs of assets and output, and free software on Linux has gaps; so that's where small tools get built:
 
 
 **Case study: Resolvagram, from Resolve to Instagram** 🎬
