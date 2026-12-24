@@ -7,6 +7,7 @@ title: Home
 
 **Adam Stanger** is a producer, director, and editor with 30+ years of work aired globally. He also builds the infrastructure behind much of his own production work — self-hosted servers, local AI pipelines, and automation tooling, configured and maintained by hand, not outsourced.
 
+
 ---
 
 ## Now
@@ -16,6 +17,7 @@ September 2026 — Building out a self-hosted monitoring and resilience stack (U
 November 2026 —  Building a news pipeline (n8n, local AI models, Telegram alerts, Discord) where automation collects and drafts and every keeper is spot-checked against its source.  Prompts are suggestions while code is a rule now in a week of unattended testing with no cloud or AI costs.  It's called HollAIwood.  First editing gig wrapped in October.
 
 December 2026 —  It made more sense to build the news pipeline and use 2 workflows and data tables.  Self-managed hardware and infrastructure is just that; and that's where discoveries like this happen:  
+
 
 **Case study: a faster hero video** 📊
 
@@ -28,7 +30,10 @@ December 2026 —  It made more sense to build the news pipeline and use 2 workf
 - ☁️ Cloudflare serves the cached copy, so the laptop is barely touched
 - 🔙 Backups and `--update=none` on every step
 
+
+
 Editing briefs created a need to standardize the specs of assets and output, and free software on Linux has gaps; so that's where small tools get built:
+
 
 **Case study: Resolvagram, from Resolve to Instagram** 🎬
 
@@ -43,6 +48,7 @@ Editing briefs created a need to standardize the specs of assets and output, and
 - 📐 One flag for Reel 9:16, feed 4:5, square or landscape, padded and never cropped
 - 🔙 Skips files that already exist unless you pass `--force`
 - 🤝 Companion to Paper Edit → Clips: footage in, finished edit out
+
 
 ---
 
@@ -59,6 +65,7 @@ A hands-on project hosting public websites on self-managed hardware, monitored w
 - [Paper Edit → Clips](https://el-jefe88.github.io/paper-edit.html) — turning a handwritten shot log into ready-to-cut footage, currently in active use
 - [Resolvagram](https://github.com/el-jefe88/resolvagram) — one command (or one browser page, offline) turns a DaVinci Resolve Linux export into an Instagram-ready MP4. Companion to Paper Edit → Clips.
 
+
 ---
 
 ## Production
@@ -72,17 +79,20 @@ Co-founded a startup that designed, built, and launched Peeqr, a live streaming 
 **Lanikai Communications** — Executive Producer, 1998–2004
 Creative direction and production management across Southeast Asia for government, multinational, and broadcast clients.
 
+
 ---
 
 ## Press
 
 Featured in the [LA Examiner](https://laexaminer.com/ai-moves-beyond-automation-to-cut-costs-and-change-business-workflows/) on how businesses are using AI to cut costs and restructure content production workflows.
 
+
 ---
 
 ## Writing
 
 Longer-form thinking on AI, production, and the entertainment industry reporting from inside the build, not from the sidelines lives at [HollAIwood](https://el-jefe88.github.io/REPLACE-WITH-LINK) — .
+
 
 ---
 
