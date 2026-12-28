@@ -30,7 +30,6 @@ December 2026 —  It made more sense to build the news pipeline and use 2 workf
 - ☁️ Cloudflare serves the cached copy, so the laptop is barely touched
 - 🔙 Backups and `--update=none` on every step
 
-
 **Case study: Resolvagram, from Resolve to Instagram** 🎬
 
 - **Problem:** DaVinci Resolve Free on Linux can't encode H.264 or AAC, so its exports get rejected by Instagram's uploader. 
