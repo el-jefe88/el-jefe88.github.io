@@ -3,12 +3,9 @@ layout: project
 title: Resolvagram
 description: Exporting from DaVinci Resolve Linux into an Instagram-ready MP4.
 ---
-# About Me
+# Resolvagram
 
-Write your page here.
-Resolvagram
-
-Turn DaVinci Resolve (Free, Linux) exports into Instagram-ready MP4s with one command.
+Turn DaVinci Resolve (Free, Linux) exports into Instagram-ready MP4s with one command. Because -
 
 DaVinci Resolve Free on Linux can't encode H.264 video or AAC audio, so what it exports (DNxHR, MPEG-4, PCM audio) gets rejected or mangled by Instagram's uploader. insta_ready.sh closes that gap: export from Resolve in the format it can make well, run the script, upload the result.
 
