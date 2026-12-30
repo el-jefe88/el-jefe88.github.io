@@ -30,20 +30,6 @@ December 2026 —  It made more sense to build the news pipeline and use 2 workf
 - ☁️ Cloudflare serves the cached copy, so the laptop is barely touched
 - 🔙 Backups and `--update=none` on every step
 
-**Case study: Resolvagram, from Resolve to Instagram** 🎬
-
-- **Problem:** DaVinci Resolve Free on Linux can't encode H.264 or AAC, so its exports get rejected by Instagram's uploader. 
-- **What changed:** export DNxHR and PCM audio from Resolve, then run one command that converts it to an Instagram-ready MP4. A browser page builds the command, and a tiny local helper runs it offline.
-- **Result:** an upload-ready file from one command, H.264 High, 8-bit yuv420p, AAC stereo, `+faststart`. To quote George Costanza: "Significant shrinkage."
-- **Footprint:** one bash script, one small Python helper, one HTML page. Nothing to install beyond ffmpeg.
-- 🎞️ DNxHR in, H.264 + AAC out: 8-bit yuv420p, 192 kbps audio at 44.1 kHz
-- 🧠 The script tests every ffmpeg on the PATH and uses the one that has libx264 and aac
-- 🌐 Offline browser page: type your clip names, press Convert, watch the progress
-- 🔒 The helper listens on 127.0.0.1 only, so nothing leaves the machine
-- 📐 One flag for Reel 9:16, feed 4:5, square or landscape, padded and never cropped
-- 🔙 Skips files that already exist unless you pass `--force`
-- 🤝 Companion to Paper Edit → Clips: footage in, finished edit out
-
 
 ---
 
