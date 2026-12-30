@@ -18,6 +18,18 @@ November 2026 —  Building a news pipeline (n8n, local AI models, Telegram aler
 
 December 2026 —  It made more sense to build the news pipeline and use 2 workflows and data tables.  Self-managed hardware and infrastructure is just that; and that's where discoveries like these happen:  
 
+
+**Case study: a faster hero video** 📊
+
+- **Problem:** a heavy video, a blank screen while it loaded, and a home server with slow upload.
+- **What changed:** a smaller file, an instant poster picture, and long “keep this copy” instructions.
+- **Result:** about half the video size, a poster that shows at once, and repeat visits that download nothing. Tested on an iPhone over mobile data.
+- **Footprint:** two small server rules and two new files.
+- 🖼️ 33 KB poster, so there is no blank screen while it loads
+- 🧠 nginx `Cache-Control`: one year for the video, one week for the poster
+- ☁️ Cloudflare serves the cached copy, so the laptop is barely touched
+- 🔙 Backups and `--update=none` on every step
+
 **Case study: Resolvagram, from Resolve to Instagram** 🎬
 
 - **Problem:** DaVinci Resolve Free on Linux can't encode H.264 or AAC, so its exports get rejected by Instagram's uploader. 
@@ -31,17 +43,6 @@ December 2026 —  It made more sense to build the news pipeline and use 2 workf
 - 📐 One flag for Reel 9:16, feed 4:5, square or landscape, padded and never cropped
 - 🔙 Skips files that already exist unless you pass `--force`
 - 🤝 Companion to Paper Edit → Clips: footage in, finished edit out
-
-**Case study: a faster hero video** 📊
-
-- **Problem:** a heavy video, a blank screen while it loaded, and a home server with slow upload.
-- **What changed:** a smaller file, an instant poster picture, and long “keep this copy” instructions.
-- **Result:** about half the video size, a poster that shows at once, and repeat visits that download nothing. Tested on an iPhone over mobile data.
-- **Footprint:** two small server rules and two new files.
-- 🖼️ 33 KB poster, so there is no blank screen while it loads
-- 🧠 nginx `Cache-Control`: one year for the video, one week for the poster
-- ☁️ Cloudflare serves the cached copy, so the laptop is barely touched
-- 🔙 Backups and `--update=none` on every step
 
 
 ---
